@@ -1,0 +1,7 @@
+state/
+.env
+__pycache__/
+*.pyc
+*.bak_*
+*.db
+storageState.json

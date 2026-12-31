@@ -1,0 +1,10 @@
+services:
+  fb-sniper:
+    build: .
+    container_name: fb-sniper
+    restart: unless-stopped
+    shm_size: "1gb"
+    env_file:
+      - .env
+    volumes:
+      - ./state:/app/state
